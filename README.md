@@ -212,6 +212,14 @@ Some platforms issue account-, project-, or region-specific endpoints. Those are
 - **API base URL:** `https://api.replicate.com/v1`
 - **Models:** Community and publisher models with model-specific versions and API inputs; browse the [model catalog](https://replicate.com/explore).
 
+### Vooqi (伍六七API)
+
+- **Description:** A prepaid, usage-based third-party AI API gateway for text and image generation, with OpenAI-compatible and documented native API routes.
+- **Homepage:** [vooqi.xyz](https://vooqi.xyz/)
+- **Docs:** [API documentation](https://vooqi.xyz/docs/)
+- **API base URL:** `https://vooqi.xyz/v1` for the OpenAI-compatible route; see [authentication and Base URL](https://vooqi.xyz/docs/#base-url) for the Claude and Gemini routes.
+- **Models:** GPT, Claude, Gemini, and Grok model families; see the [current model catalog and group pricing](https://vooqi.xyz/model-plaza). Availability depends on the selected group.
+
 ## Contributing
 
 Contributions are welcome! Please read [contribute.md](./contribute.md) for the pull-request steps and the format for adding a provider.
